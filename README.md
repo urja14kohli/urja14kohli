@@ -28,7 +28,7 @@ Gemini, DeepSeek, Claude, GPT and LLaMA scored on performance, ethics and bias m
 
 ## Projects
 
-**[Pawnzi Scheme](https://devpost.com/software/pawnzi-scheme-starring-pawn-malone)** · Cal Hacks 13.0
+**[Pawnzi Scheme](https://urja14kohli.github.io/repo/projects/pawnzi-scheme)** · Cal Hacks 13.0
 
 Two-arm chess robot: 14 Python/Rust/TypeScript services on a ZeroMQ bus, a Rust engine (>90% wins vs Stockfish up to 2100 Elo), RealSense + MediaPipe hand watchers gating the arms, and a MuJoCo digital twin. Voice mode turns speech into exactly one legal move. [Demo](https://youtu.be/0GeE9_3yfYk)
 
