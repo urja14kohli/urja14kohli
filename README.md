@@ -1,150 +1,64 @@
-<h1 align="center">Hi, I'm Urja</h1>
+# Urja Kohli
 
-<p align="center">
-  <a href="https://urjakohli.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=800&color=8C1515&center=true&vCenter=true&width=600&lines=Product+%C2%B7+Applied+AI+%C2%B7+ML+Research;MS%26E+%40+Stanford+University" alt="Typing SVG" />
-  </a>
-</p>
+MS&E student at Stanford. I study how people move, build robots, and use applied AI where it helps.
 
-<p align="center">
-  <a href="https://linkedin.com/in/urja-kohli04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:urja@stanford.edu"><img src="https://img.shields.io/badge/Email-8C1515?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://urjakohli.com"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Website"/></a>
-</p>
+**Currently:** motion tracking research in the [CHARM Lab](https://charm.stanford.edu) (Stanford Robotics Center), measuring upper-body motion while people put on and take off clothing, toward robot-assisted dressing.
 
-<p align="center"><i>I work where engineering meets product: building AI systems, shipping them, and measuring what they do.</i></p>
+[Projects page](https://urja14kohli.github.io/repo/) · [urjakohli.com](https://urjakohli.com) · [LinkedIn](https://linkedin.com/in/urja-kohli04) · urja@stanford.edu
 
 ---
 
-## About me
+## Research
 
-- **MS&E @ Stanford**, doing ML research at the **Stanford Robotics Center**
-- Co-founded **Sonetz**, a B2B LLM automation platform with four agentic products used by enterprise clients
-- Currently building **[PostWeekly](https://postweekly.app)**, which helps small brands figure out *what* to post
-- I like the full loop: **understand the user → build → ship → measure → fix**
-- Ask me about agentic workflows, RAG, model evaluation, or turning a messy idea into a shipped product
+**[Tracking the body while it gets dressed](https://github.com/urja14kohli/zipperbot)** · CHARM Lab, Stanford, 2026
 
----
+Clothing hides the joints you want to track. I compared marker-based (OptiTrack) and video-based (OpenCap) capture, iterated on see-through garments, and used IMUs to fill the gaps the cameras miss. Wrist markers went from about 55% to 85% visible, and IMU-assisted gap filling had about 40% less error than interpolation.
 
-## Highlights
+`Python` `OptiTrack` `OpenCap` `Movella DOT IMUs` `OpenSim`
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Stanford-MS%26E-8C1515?style=for-the-badge" alt="Stanford MS&E"/>
-  <img src="https://img.shields.io/badge/Research-Stanford_Robotics_Center-8C1515?style=for-the-badge" alt="Stanford Robotics Center"/>
-  <img src="https://img.shields.io/badge/Founder-Sonetz-111111?style=for-the-badge" alt="Founder Sonetz"/>
-</p>
+**[Voice-controlled, tendon-driven bionic hand](https://arxiv.org/abs/2608.25222)** · IGDTUW, 2025
 
-<table align="center">
-<tr>
-<td align="center" width="160"><h2>4</h2>agentic products shipped to enterprise clients</td>
-<td align="center" width="160"><h2>28</h2>small businesses using PostWeekly</td>
-<td align="center" width="160"><h2>94%</h2>gesture accuracy on the bionic hand</td>
-<td align="center" width="160"><h2>6</h2>research papers across AI, robotics and agriculture</td>
-<td align="center" width="160"><h2>11.9K</h2>GitHub stars on Meshery, which I built an adapter for</td>
-</tr>
-</table>
+Servo-driven tendons move each finger; spoken commands, classified with TF-IDF and a linear SVM (94% accuracy on 1,000+ commands), trigger open hand, fist, pinch and half flexion over Bluetooth.
 
----
+`Arduino` `Embedded C` `Python` `scikit-learn`
 
-## Featured projects
+**[Critical insights into leading conversational AI models](https://arxiv.org/abs/2510.22729)** · IGDTUW, 2025
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A comparison of Gemini, DeepSeek, Claude, GPT and LLaMA on performance, ethics and bias mitigation, and usability.
 
-### [PostWeekly](https://postweekly.app)
-**Instagram content planning tool**
+## Projects
 
-Helps small brands decide *what* to post, not just when. Used by **28 small businesses** with **2K+ views** per posting cycle.
+**[Pawnzi Scheme](https://devpost.com/software/pawnzi-scheme-starring-pawn-malone)** · Cal Hacks 13.0
 
-`Next.js` `TypeScript` `Supabase` `Azure OpenAI`
+A two-arm chess robot with a voice mode, so people who can no longer move pieces can play a real board. Two independent hand watchers and a foot pedal freeze the arms; tested in a MuJoCo digital twin. [Demo](https://youtu.be/0GeE9_3yfYk)
 
-</td>
-<td width="50%" valign="top">
+**[Doppelgänger](https://github.com/lmcfall13/doppelganger)** · Stanford CS 329M, 2026
 
-### Sonetz
-**B2B LLM workflow automation**
+A shared, typed graph of a codebase that a developer and a coding agent both read and edit; the agent proposes changes on the graph, through MCP tools, before a person approves them.
 
-**Four agentic products** across CRM, support, marketing and legal, with custom agent workflows for each enterprise client.
+**[Meshery adapter](https://github.com/urja14kohli/meshery-demo-adapter)** and **[WasmEdge sentiment agent](https://github.com/urja14kohli/wasmedge-agent)**
 
-`TypeScript` `Python` `AWS` `Azure`
+Open-source learning projects: a Go and React adapter for the Meshery cloud-native manager, and a Rust sentiment engine running in WebAssembly.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**[PostWeekly](https://postweekly.app)**
 
-### [RedditReady](https://redfit.vercel.app)
-**Subreddit post checker**
-
-Rule-based scoring plus RAG rewrites from a vector DB. Built end-to-end **in 24 hours**.
-
-`Next.js` `TypeScript` `RAG` `Vector DB`
-
-</td>
-<td width="50%" valign="top">
-
-### [Meshery Demo Adapter](https://github.com/urja14kohli/meshery-demo-adapter)
-**Cloud-native infrastructure**
-
-Adapter for [Meshery](https://github.com/meshery/meshery) (11.9K stars), the cloud-native manager. Go backend, React frontend.
-
-`Go` `React` `TypeScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [WasmEdge Sentiment Agent](https://github.com/urja14kohli/wasmedge-agent)
-**Edge AI**
-
-Lightweight sentiment engine in Rust running on WebAssembly via WasmEdge, with rule-based and extended-lexicon modes.
-
-`Rust` `WebAssembly`
-
-</td>
-<td width="50%" valign="top">
-
-### [Voice-Actuated Bionic Hand](https://doi.org/10.48550/arXiv.2608.25222)
-**ML + embedded systems**
-
-TF-IDF + Linear SVM pipeline trained on 1,000+ natural-language commands. **94% gesture prediction accuracy**.
-
-`Python` `scikit-learn` `Embedded C`
-
-</td>
-</tr>
-</table>
-
----
+A content planning tool that helps small brands decide what to post, used by 28 small businesses.
 
 ## Publications
 
 | Paper | Venue |
 |---|---|
-| **Development of a Voice-Controlled Tendon-Driven Bionic Hand**<br/><sub>**Urja Kohli**, Shagata Chanda, Kritika Gandhi, Charu Nigam, Aditi Surya Kamal, Pooja Bhati · 2025</sub> | International Conference on Advances in Civil and Mechanical Engineering in 22nd Century (ACME-2026) · [arXiv](https://doi.org/10.48550/arXiv.2608.25222) |
-| **Systematic Review of Anthropomorphic 3D-Printed Bionic Hands**<br/><sub>**Urja Kohli**, Shagata Chanda, Charu Nigam, Kritika Gandhi, Aditi Surya Kamal, Pooja Bhati · 2026</sub> | International Conference on Advances in Materials, Design and Manufacturing (ICAMDM 2025) · *Key Engineering Materials* · [Paper](https://www.scientific.net/KEM.1058.127) |
+| **Development of a Voice-Controlled Tendon-Driven Bionic Hand**<br/><sub>**Urja Kohli**, Shagata Chanda, Kritika Gandhi, Charu Nigam, Aditi Surya Kamal, Pooja Bhati · 2025</sub> | ACME-2026 · [arXiv](https://doi.org/10.48550/arXiv.2608.25222) |
+| **Systematic Review of Anthropomorphic 3D-Printed Bionic Hands**<br/><sub>**Urja Kohli**, Shagata Chanda, Charu Nigam, Kritika Gandhi, Aditi Surya Kamal, Pooja Bhati · 2026</sub> | ICAMDM 2025 · *Key Engineering Materials* · [Paper](https://www.scientific.net/KEM.1058.127) |
 | **Critical Insights into Leading Conversational AI Models**<br/><sub>**Urja Kohli**, Aditi Singh, Arun Sharma · 2025</sub> | [arXiv:2510.22729](https://doi.org/10.48550/arXiv.2510.22729) |
 | **Evaluation of Paddy-Pisciculture Hybrid Farming (PPHF) in the Yamuna Plains of India**<br/><sub>**Urja Kohli**, Pooja Bhati · 2025</sub> | [agriRxiv](https://doi.org/10.31220/agriRxiv.2025.00379) |
-| **Student-Led Sustainability and Social Entrepreneurship in Higher Education: The Case of The Khajoor Co.**<br/><sub>**Urja Kohli**, Vanshika Kaushik · 2025</sub> | [Enactus Global Research Network (EGRN) Compendium 2025](https://www.enactusaustralia.org.au/impact/enactus-global-research-network/) |
+| **Student-Led Sustainability and Social Entrepreneurship in Higher Education: The Case of The Khajoor Co.**<br/><sub>**Urja Kohli**, Vanshika Kaushik · 2025</sub> | [EGRN Compendium 2025](https://www.enactusaustralia.org.au/impact/enactus-global-research-network/) |
 | **Pattern Recognition: An Overview to Text, Image and Sound Processing**<br/><sub>**Urja Kohli**, Arun Sharma · 2024</sub> | International Conference on Advancing Software and Computing Technologies |
 
----
+## Tools
 
-## Tech stack
+**Research:** OptiTrack and Motive, OpenCap, OpenSim, IMUs, MuJoCo, signal processing
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,rust,go,c,react,nextjs,nodejs,tailwind,supabase,postgres,aws,azure,git,figma&perline=8" alt="Tech stack"/>
-</p>
+**Code:** Python, TypeScript, Rust, Go, C, SQL · NumPy, SciPy, pandas, scikit-learn · Next.js, React
 
-| | |
-|---|---|
-| **AI/ML** | LLMs, RAG, agentic workflows, model evaluation, Bayesian optimization, computer vision, scikit-learn |
-| **Data & Product** | Product analytics, funnel & cohort analysis, A/B testing, dashboards, monitoring, Tableau |
-| **Engineering** | Python, TypeScript, SQL, Rust, Go, C · Next.js, React, Node.js · Supabase, PostgreSQL, AWS, Azure |
-| **Tools** | Git, Cursor, Claude Code, Figma |
-
----
-
-<p align="center"><i>Always happy to talk about AI products, research, or something you're building. Reach out at <a href="mailto:urja@stanford.edu">urja@stanford.edu</a>.</i></p>
+**Workflow:** Git, Cursor, Claude Code
