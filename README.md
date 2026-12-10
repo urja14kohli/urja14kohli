@@ -16,7 +16,7 @@ Python pipeline for upper-body kinematics during donning and doffing: 25-marker 
 
 `Python` `OptiTrack` `OpenCap` `Movella DOT IMUs` `OpenSim`
 
-**[Bionic Hand](https://arxiv.org/abs/2608.25222)** · Undergrad Thesis Project, 2025
+**[Bionic Hand](https://arxiv.org/abs/2608.25222)** · Undergrad Thesis Project, 2026
 
 3D-printed PLA hand with 5 MG996R servos driving nylon tendons over PWM. Voice commands go over HC-05 Bluetooth to an Arduino gesture map; a TF-IDF + linear SVM classifier (94% on 1,000 commands, 0.55 confidence gate) maps loose phrasing to gestures.
 
